@@ -6,7 +6,8 @@
 * `Preset` - What preset for the Controller to use by Default.
 * `Octave Offset` - The Octave offset is used to line the controller up properly with your MIDI controller. This should be 3 in most cases.
 * `Do Fade` - Toggles if the notes fade out on key up.
-* `Fade Start` - The second in the recorded sample that the note ends and the fade should start. 
+* `Fade Start` - The second in the recorded sample that the note ends and the fade should start.
+* `End Note` - Toggles if the notes stop on key up.
 * `Owner Out_TMP` [optional] - Displays who's the current Owner of the Controller Using TextMeshPro.
 * `Owner Out` [optional] - Displays who's the current Owner of the Controller.
 * `Preset Out_TMP` [optional] - Displays the current preset of the MIDI Controller using TextMeshPro.
