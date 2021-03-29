@@ -7,7 +7,7 @@ The script can hold any number of sound samples that can be used for the Control
 
 ![](https://github.com/VrcUdon/MIDIController/blob/main/.github/WIKIpictures/MIDIsamples.PNG?raw=true)
 
-There are only 2 fields on this script.
+### Fields
 * `Preset Name` - Preset name is used to automatically label the Preset button to it's chosen Preset. 
 * `Samples` - This is the Array the holds the Audio clips.
 
