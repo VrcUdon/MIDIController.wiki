@@ -9,6 +9,8 @@
 * `Fade Start` - The second in the recorded sample that the note ends and the fade should start. 
 * `Owner Out_TMP` [optional] - Displays who's the current Owner of the Controller Using TextMeshPro.
 * `Owner Out` [optional] - Displays who's the current Owner of the Controller.
+* `Preset Out_TMP` [optional] - Displays the current preset of the MIDI Controller using TextMeshPro.
+* `Preset Out` [optional] - Displays the current preset of the MIDI Controller.
 * `Debug Out` [optional] - Displays Debug data.
 
 ## Setting Up a New Controller
