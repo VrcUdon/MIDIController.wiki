@@ -1,0 +1,1 @@
+This page is going to go over how to set up the sounds the MIDI controller is going to use.
