@@ -13,6 +13,6 @@ There are only 2 fields on this script.
 
 ## Setting up a Preset
 
-Creating a new preset takes a little time but should be pretty easy. Just name your Preset and assign the samples in order from lowest note to highest. The Controller's range starts at C1 and should be able to go as high as you want it to, although the Desktop keyboard stops at C6 (sample 61)
+Creating a new preset takes a little time but should be pretty easy. Just name your Preset and assign the samples in order from lowest note to highest. The Controller's range starts at C1 and should be able to go as high as you want it to, although the Desktop keyboard stops at C6 (sample 61). You do not need to fill each sample. So if you wanted to have keys that don't play anything this is supported, just leave the sample blank.
 
 ![](https://github.com/VrcUdon/MIDIController/blob/main/.github/WIKIpictures/MIDIsamples_Example.PNG?raw=true)
