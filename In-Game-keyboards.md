@@ -1,4 +1,4 @@
-# Desktop
+# Desktop/VR
 ### Overview
 
 ### Setup
