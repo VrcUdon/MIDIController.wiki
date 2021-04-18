@@ -1,7 +1,12 @@
 # Desktop/VR
-### Overview
+## Overview
 
-### Setup
+## Controls
+
+- `Left-Crtl` - Open/Closes keyboard
+- `Esc` - Closes keyboard if open
+
+## Setup
 Setup should be Super simple!
 
 Drag and drop the prefab [placeholder]
@@ -32,7 +37,5 @@ public override void MidiNoteOn(int _channel, int _note, int _velocity)
 - Change `public MIDIcontroller MidiController;` to `public [Your Controller's Class name] MidiController;`
   - the Class name is usually what you name the file and can be found at the top of your Script.
     - Example: `public class MIDIPlayer : UdonSharpBehaviour` `MIDIPlayer` is the Class name in this example
-###
-
 
 # VR
