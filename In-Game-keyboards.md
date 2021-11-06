@@ -1,5 +1,6 @@
 # Desktop/VR
 ## Overview
+The In Game Keyboard is used to emulate MIDI input for both VR and Desktop users.
 
 ## Controls
 
@@ -39,3 +40,7 @@ public override void MidiNoteOn(int _channel, int _note, int _velocity)
     - Example: `public class MIDIPlayer : UdonSharpBehaviour` `MIDIPlayer` is the Class name in this example
 
 # VR
+## Overview
+Physical VR support is planned for the future but does not work at the moment.
+
+How is this different from the desktop/vr keyboard? This is ment to be an actual object you play, and not a UI menu.
